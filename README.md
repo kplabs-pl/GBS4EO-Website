@@ -1,4 +1,4 @@
-# GBS4EO Website
+# GBS4EO Blog
 
 Hello world!
 
