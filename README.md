@@ -1,5 +1,5 @@
 # GBS4EO Blog
 
-Hello world!
+## Two new GBS4EO papers headed to IGARSS 2027
 
 To be continued...
