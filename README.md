@@ -1,6 +1,6 @@
-# Two new GBS4EO papers headed to IGARSS 2027
+# GBS4EO Blog
 
-## Introduction
+## Two new GBS4EO papers headed to IGARSS 2027
 
 Can a photonic quantum computer help us make sense of what satellites see? That’s the question behind GBS4EO, and today we’re sharing two new results from the project: a quantum-native method for choosing the most useful spectral bands in hyperspectral images, and a quantum-native approach to finding methane plumes in airborne imagery. We’re preparing both papers for submission to IGARSS 2027, the IEEE International Geoscience and Remote Sensing Symposium.
 
